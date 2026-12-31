@@ -1,0 +1,61 @@
+version,picture,mark,reason,points
+old,1,unfit,no places,6
+old,2,unfit,no places,4
+old,3,unfit,no places,4
+old,4,fit,,5
+old,5,unfit,no places,4
+old,6,unfit,no places,6
+old,7,unfit,no places,5
+old,8,fit,,5
+old,9,unfit,no places,4
+old,10,fit,,5
+old,11,unfit,no places,5
+old,12,unfit,no places,4
+old,13,fit,,5
+old,14,fit,,7
+old,15,unfit,no places,5
+old,16,fit,,5
+old,17,unfit,no places,5
+old,18,fit,,6
+old,19,unfit,no places,4
+old,20,fit,,4
+new,1,unfit,does not tell about the step,9
+new,2,fit,,8
+new,3,unfit,no places,8
+new,4,fit,,10
+new,5,unfit,not true; no places,9
+new,6,unfit,does not tell about the step,9
+new,7,unfit,not true,9
+new,8,fit,,9
+new,9,unfit,not true,9
+new,10,unfit,no places,9
+new,11,fit,,9
+new,12,unfit,no places,9
+new,13,unfit,no places,9
+new,14,unfit,does not tell about the step; no places,9
+new,15,fit,,9
+new,16,unfit,not true; no places,8
+new,17,unfit,no places,9
+new,18,unfit,not true,9
+new,19,unfit,no places,9
+new,20,fit,,9
+part_4,1,unfit,does not tell about the step,7
+part_4,2,fit,,6
+part_4,3,fit,,7
+part_4,4,fit,,5
+part_4,5,fit,,6
+part_4,6,unfit,does not tell about the step,6
+part_4,7,fit,,7
+part_4,8,fit,,6
+part_4,9,fit,,6
+part_4,10,fit,,7
+part_4,11,unfit,does not tell about the step,6
+part_4,12,fit,,6
+part_4,13,fit,,6
+part_4,14,fit,,7
+part_4,15,fit,,6
+part_4,16,fit,,6
+part_4,17,fit,,5
+part_4,18,fit,,6
+part_4,19,unfit,no places,5
+part_4,20,fit,,6
